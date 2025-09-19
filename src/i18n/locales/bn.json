@@ -1,0 +1,164 @@
+{
+  "app": {
+    "title": "গার্ডিয়ান গ্রিন",
+    "subtitle": "ইকো-ওয়েস্ট ম্যানেজমেন্ট সিস্টেম"
+  },
+  "common": {
+    "loading": "লোড হচ্ছে...",
+    "submit": "জমা দিন",
+    "cancel": "বাতিল করুন",
+    "save": "সেভ করুন",
+    "delete": "মুছে দিন",
+    "edit": "সম্পাদনা করুন",
+    "view": "দেখুন",
+    "close": "বন্ধ করুন",
+    "yes": "হ্যাঁ",
+    "no": "না",
+    "search": "অনুসন্ধান করুন",
+    "filter": "ফিল্টার",
+    "clear": "পরিষ্কার করুন",
+    "back": "পিছনে",
+    "next": "পরবর্তী",
+    "previous": "পূর্ববর্তী",
+    "refresh": "রিফ্রেশ",
+    "logout": "লগআউট"
+  },
+  "auth": {
+    "login": "লগইন",
+    "email": "ইমেইল",
+    "password": "পাসওয়ার্ড",
+    "loginButton": "লগইন করুন",
+    "welcomeBack": "আবার স্বাগতম",
+    "enterCredentials": "আপনার অ্যাকাউন্ট অ্যাক্সেস করতে আপনার বিবরণ প্রবেশ করান",
+    "invalidCredentials": "ভুল বিবরণ",
+    "loginSuccess": "লগইন সফল"
+  },
+  "header": {
+    "dashboard": "ড্যাশবোর্ড",
+    "complaints": "অভিযোগ",
+    "reports": "রিপোর্ট",
+    "credits": "ক্রেডিট",
+    "workers": "শ্রমিক",
+    "profile": "প্রোফাইল",
+    "language": "ভাষা"
+  },
+  "user": {
+    "dashboard": "ব্যবহারকারী ড্যাশবোর্ড",
+    "welcomeMessage": "গার্ডিয়ান গ্রিনে স্বাগতম",
+    "newComplaint": "নতুন অভিযোগ",
+    "myComplaints": "আমার অভিযোগ",
+    "myCredits": "আমার ক্রেডিট",
+    "workerDirectory": "শ্রমিক ডিরেক্টরি",
+    "awarenessVideo": "সচেতনতা ভিডিও"
+  },
+  "admin": {
+    "dashboard": "অ্যাডমিন ড্যাশবোর্ড",
+    "complaintManagement": "অভিযোগ ব্যবস্থাপনা",
+    "reportManagement": "রিপোর্ট ব্যবস্থাপনা",
+    "creditsManagement": "ক্রেডিট ব্যবস্থাপনা",
+    "greenChampion": "গ্রিন চ্যাম্পিয়ন",
+    "allComplaints": "সকল অভিযোগ",
+    "pendingComplaints": "বিচারাধীন অভিযোগ",
+    "assignedComplaints": "নিযুক্ত অভিযোগ",
+    "resolvedComplaints": "সমাধানকৃত অভিযোগ"
+  },
+  "complaints": {
+    "title": "অভিযোগ",
+    "newComplaint": "নতুন অভিযোগ",
+    "complaintForm": "অভিযোগ ফর্ম",
+    "name": "নাম",
+    "location": "অবস্থান",
+    "description": "বিবরণ",
+    "photo": "ছবি",
+    "uploadPhoto": "ছবি আপলোড করুন",
+    "status": "অবস্থা",
+    "assignedWorker": "নিযুক্ত শ্রমিক",
+    "createdAt": "তৈরি করা হয়েছে",
+    "noComplaints": "কোন অভিযোগ পাওয়া যায়নি",
+    "complaintSubmitted": "অভিযোগ সফলভাবে জমা দেওয়া হয়েছে",
+    "assignWorker": "শ্রমিক নিয়োগ করুন",
+    "updateStatus": "অবস্থা আপডেট করুন",
+    "pending": "বিচারাধীন",
+    "assigned": "নিযুক্ত",
+    "inProgress": "চলমান",
+    "resolved": "সমাধানকৃত",
+    "cancelled": "বাতিল"
+  },
+  "reports": {
+    "title": "রিপোর্ট",
+    "newReport": "নতুন রিপোর্ট",
+    "reportForm": "রিপোর্ট ফর্ম",
+    "complaintId": "অভিযোগ আইডি",
+    "description": "বিবরণ",
+    "reportSubmitted": "রিপোর্ট সফলভাবে জমা দেওয়া হয়েছে",
+    "noReports": "কোন রিপোর্ট পাওয়া যায়নি",
+    "open": "খোলা",
+    "investigating": "তদন্তাধীন",
+    "closed": "বন্ধ"
+  },
+  "credits": {
+    "title": "ক্রেডিট",
+    "myCredits": "আমার ক্রেডিট",
+    "totalCredits": "মোট ক্রেডিট",
+    "earnCredits": "ক্রেডিট অর্জন করুন",
+    "redeemCredits": "ক্রেডিট রিডিম করুন",
+    "redeemCode": "রিডিম কোড",
+    "creditsRequired": "রিডেম্পশনের জন্য ১০০ ক্রেডিট প্রয়োজন",
+    "creditsAdded": "ক্রেডিট সফলভাবে যোগ করা হয়েছে",
+    "creditsRedeemed": "ক্রেডিট সফলভাবে রিডিম করা হয়েছে",
+    "insufficientCredits": "পর্যাপ্ত ক্রেডিট নেই",
+    "addCredits": "ক্রেডিট যোগ করুন",
+    "amount": "পরিমাণ"
+  },
+  "workers": {
+    "title": "শ্রমিক",
+    "workerDirectory": "শ্রমিক ডিরেক্টরি",
+    "name": "নাম",
+    "phone": "ফোন",
+    "priceSteel": "স্টিলের দাম (প্রতি কেজি)",
+    "pricePlastic": "প্লাস্টিকের দাম (প্রতি কেজি)",
+    "pricePaper": "কাগজের দাম (প্রতি কেজি)",
+    "contact": "যোগাযোগ",
+    "noWorkers": "কোন শ্রমিক পাওয়া যায়নি"
+  },
+  "awarenessVideo": {
+    "title": "পরিবেশ সচেতনতা",
+    "subtitle": "বর্জ্য ব্যবস্থাপনা সম্পর্কে এই গুরুত্বপূর্ণ ভিডিওটি দেখুন",
+    "watchVideo": "ভিডিও দেখুন",
+    "skipForNow": "এখন বাদ দিন",
+    "videoWatched": "দেখার জন্য ধন্যবাদ! আপনি ১০ ক্রেডিট পেয়েছেন।"
+  },
+  "greenChampion": {
+    "title": "গ্রিন চ্যাম্পিয়ন",
+    "subtitle": "সর্বোচ্চ পরিবেশগত ক্রেডিট সহ ব্যবহারকারী",
+    "noChampion": "এখনও কোন গ্রিন চ্যাম্পিয়ন নেই",
+    "credits": "ক্রেডিট"
+  },
+  "forms": {
+    "required": "এই ক্ষেত্রটি আবশ্যক",
+    "invalidEmail": "ভুল ইমেইল ঠিকানা",
+    "minLength": "সর্বনিম্ন {{count}} অক্ষর প্রয়োজন",
+    "maxLength": "সর্বোচ্চ {{count}} অক্ষর অনুমোদিত"
+  },
+  "messages": {
+    "success": "অপারেশন সফলভাবে সম্পন্ন হয়েছে",
+    "error": "একটি ত্রুটি ঘটেছে",
+    "networkError": "নেটওয়ার্ক ত্রুটি। অনুগ্রহ করে আপনার সংযোগ পরীক্ষা করুন।",
+    "serverError": "সার্ভার ত্রুটি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।",
+    "notFound": "রিসোর্স পাওয়া যায়নি",
+    "unauthorized": "অননুমোদিত অ্যাক্সেস",
+    "confirmDelete": "আপনি কি সত্যিই এই আইটেমটি মুছে দিতে চান?",
+    "noData": "কোন ডেটা উপলব্ধ নেই"
+  },
+  "navigation": {
+    "home": "হোম",
+    "dashboard": "ড্যাশবোর্ড",
+    "complaints": "অভিযোগ",
+    "reports": "রিপোর্ট",
+    "credits": "ক্রেডিট",
+    "workers": "শ্রমিক",
+    "settings": "সেটিংস",
+    "help": "সাহায্য",
+    "about": "সম্পর্কে"
+  }
+}

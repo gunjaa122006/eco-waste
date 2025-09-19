@@ -1,0 +1,164 @@
+{
+  "app": {
+    "title": "गार्डियन ग्रीन",
+    "subtitle": "इको-वेस्ट व्यवस्थापन प्रणाली"
+  },
+  "common": {
+    "loading": "लोड होत आहे...",
+    "submit": "सबमिट करा",
+    "cancel": "रद्द करा",
+    "save": "सेव्ह करा",
+    "delete": "डिलीट करा",
+    "edit": "संपादित करा",
+    "view": "पहा",
+    "close": "बंद करा",
+    "yes": "होय",
+    "no": "नाही",
+    "search": "शोधा",
+    "filter": "फिल्टर",
+    "clear": "क्लियर करा",
+    "back": "मागे",
+    "next": "पुढे",
+    "previous": "मागील",
+    "refresh": "रिफ्रेश करा",
+    "logout": "लॉगआउट"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "loginButton": "लॉगिन करा",
+    "welcomeBack": "परत स्वागत आहे",
+    "enterCredentials": "आपल्या खात्यात प्रवेश करण्यासाठी आपली माहिती टाका",
+    "invalidCredentials": "चुकीची माहिती",
+    "loginSuccess": "लॉगिन यशस्वी"
+  },
+  "header": {
+    "dashboard": "डॅशबोर्ड",
+    "complaints": "तक्रारी",
+    "reports": "रिपोर्ट",
+    "credits": "क्रेडिट",
+    "workers": "कामगार",
+    "profile": "प्रोफाईल",
+    "language": "भाषा"
+  },
+  "user": {
+    "dashboard": "वापरकर्ता डॅशबोर्ड",
+    "welcomeMessage": "गार्डियन ग्रीनमध्ये आपले स्वागत आहे",
+    "newComplaint": "नवीन तक्रार",
+    "myComplaints": "माझ्या तक्रारी",
+    "myCredits": "माझे क्रेडिट",
+    "workerDirectory": "कामगार निर्देशिका",
+    "awarenessVideo": "जागरूकता व्हिडिओ"
+  },
+  "admin": {
+    "dashboard": "अॅडमिन डॅशबोर्ड",
+    "complaintManagement": "तक्रार व्यवस्थापन",
+    "reportManagement": "रिपोर्ट व्यवस्थापन",
+    "creditsManagement": "क्रेडिट व्यवस्थापन",
+    "greenChampion": "ग्रीन चॅम्पियन",
+    "allComplaints": "सर्व तक्रारी",
+    "pendingComplaints": "प्रलंबित तक्रारी",
+    "assignedComplaints": "नियुक्त तक्रारी",
+    "resolvedComplaints": "सोडवलेल्या तक्रारी"
+  },
+  "complaints": {
+    "title": "तक्रारी",
+    "newComplaint": "नवीन तक्रार",
+    "complaintForm": "तक्रार फॉर्म",
+    "name": "नाव",
+    "location": "स्थान",
+    "description": "वर्णन",
+    "photo": "फोटो",
+    "uploadPhoto": "फोटो अपलोड करा",
+    "status": "स्थिती",
+    "assignedWorker": "नियुक्त कामगार",
+    "createdAt": "तयार केले",
+    "noComplaints": "कोणत्याही तक्रारी आढळल्या नाहीत",
+    "complaintSubmitted": "तक्रार यशस्वीरित्या सबमिट केली",
+    "assignWorker": "कामगार नियुक्त करा",
+    "updateStatus": "स्थिती अपडेट करा",
+    "pending": "प्रलंबित",
+    "assigned": "नियुक्त",
+    "inProgress": "प्रगतीत",
+    "resolved": "सोडवले",
+    "cancelled": "रद्द केले"
+  },
+  "reports": {
+    "title": "रिपोर्ट",
+    "newReport": "नवीन रिपोर्ट",
+    "reportForm": "रिपोर्ट फॉर्म",
+    "complaintId": "तक्रार आयडी",
+    "description": "वर्णन",
+    "reportSubmitted": "रिपोर्ट यशस्वीरित्या सबमिट केला",
+    "noReports": "कोणत्याही रिपोर्ट आढळल्या नाहीत",
+    "open": "उघडा",
+    "investigating": "तपासणीत",
+    "closed": "बंद"
+  },
+  "credits": {
+    "title": "क्रेडिट",
+    "myCredits": "माझे क्रेडिट",
+    "totalCredits": "एकूण क्रेडिट",
+    "earnCredits": "क्रेडिट कमावा",
+    "redeemCredits": "क्रेडिट रिडीम करा",
+    "redeemCode": "रिडीम कोड",
+    "creditsRequired": "रिडेम्पशनसाठी 100 क्रेडिट आवश्यक",
+    "creditsAdded": "क्रेडिट यशस्वीरित्या जोडले",
+    "creditsRedeemed": "क्रेडिट यशस्वीरित्या रिडीम केले",
+    "insufficientCredits": "अपुरे क्रेडिट",
+    "addCredits": "क्रेडिट जोडा",
+    "amount": "रक्कम"
+  },
+  "workers": {
+    "title": "कामगार",
+    "workerDirectory": "कामगार निर्देशिका",
+    "name": "नाव",
+    "phone": "फोन",
+    "priceSteel": "स्टीलची किंमत (प्रति किलो)",
+    "pricePlastic": "प्लास्टिकची किंमत (प्रति किलो)",
+    "pricePaper": "कागदाची किंमत (प्रति किलो)",
+    "contact": "संपर्क",
+    "noWorkers": "कोणतेही कामगार आढळले नाहीत"
+  },
+  "awarenessVideo": {
+    "title": "पर्यावरण जागरूकता",
+    "subtitle": "कचरा व्यवस्थापनाबद्दल हा महत्वाचा व्हिडिओ पहा",
+    "watchVideo": "व्हिडिओ पहा",
+    "skipForNow": "आता वगळा",
+    "videoWatched": "पाहिल्याबद्दल धन्यवाद! तुम्हाला 10 क्रेडिट मिळाले आहेत."
+  },
+  "greenChampion": {
+    "title": "ग्रीन चॅम्पियन",
+    "subtitle": "सर्वाधिक पर्यावरणीय क्रेडिट असलेला वापरकर्ता",
+    "noChampion": "अद्याप कोणताही ग्रीन चॅम्पियन नाही",
+    "credits": "क्रेडिट"
+  },
+  "forms": {
+    "required": "हे फील्ड आवश्यक आहे",
+    "invalidEmail": "चुकीचा ईमेल पत्ता",
+    "minLength": "किमान {{count}} अक्षरे आवश्यक",
+    "maxLength": "कमाल {{count}} अक्षरे अनुमतीत"
+  },
+  "messages": {
+    "success": "ऑपरेशन यशस्वीरित्या पूर्ण झाले",
+    "error": "एक त्रुटी उद्भवली",
+    "networkError": "नेटवर्क त्रुटी. कृपया आपले कनेक्शन तपासा.",
+    "serverError": "सर्व्हर त्रुटी. कृपया नंतर पुन्हा प्रयत्न करा.",
+    "notFound": "संसाधन सापडले नाही",
+    "unauthorized": "अनधिकृत प्रवेश",
+    "confirmDelete": "तुम्ही खरोखर हा आयटम हटवू इच्छिता?",
+    "noData": "कोणताही डेटा उपलब्ध नाही"
+  },
+  "navigation": {
+    "home": "होम",
+    "dashboard": "डॅशबोर्ड",
+    "complaints": "तक्रारी",
+    "reports": "रिपोर्ट",
+    "credits": "क्रेडिट",
+    "workers": "कामगार",
+    "settings": "सेटिंग्ज",
+    "help": "मदत",
+    "about": "बद्दल"
+  }
+}

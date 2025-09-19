@@ -1,0 +1,164 @@
+{
+  "app": {
+    "title": "गार्डियन ग्रीन",
+    "subtitle": "इको-वेस्ट प्रबंधन प्रणाली"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "submit": "जमा करें",
+    "cancel": "रद्द करें",
+    "save": "सेव करें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "view": "देखें",
+    "close": "बंद करें",
+    "yes": "हां",
+    "no": "नहीं",
+    "search": "खोजें",
+    "filter": "फिल्टर",
+    "clear": "साफ करें",
+    "back": "वापस",
+    "next": "अगला",
+    "previous": "पिछला",
+    "refresh": "ताज़ा करें",
+    "logout": "लॉगआउट"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "loginButton": "लॉगिन करें",
+    "welcomeBack": "वापस स्वागत है",
+    "enterCredentials": "अपने खाते तक पहुंचने के लिए अपनी जानकारी दर्ज करें",
+    "invalidCredentials": "गलत जानकारी",
+    "loginSuccess": "लॉगिन सफल"
+  },
+  "header": {
+    "dashboard": "डैशबोर्ड",
+    "complaints": "शिकायतें",
+    "reports": "रिपोर्ट",
+    "credits": "क्रेडिट",
+    "workers": "कार्यकर्ता",
+    "profile": "प्रोफाइल",
+    "language": "भाषा"
+  },
+  "user": {
+    "dashboard": "उपयोगकर्ता डैशबोर्ड",
+    "welcomeMessage": "गार्डियन ग्रीन में आपका स्वागत है",
+    "newComplaint": "नई शिकायत",
+    "myComplaints": "मेरी शिकायतें",
+    "myCredits": "मेरे क्रेडिट",
+    "workerDirectory": "कार्यकर्ता निर्देशिका",
+    "awarenessVideo": "जागरूकता वीडियो"
+  },
+  "admin": {
+    "dashboard": "एडमिन डैशबोर्ड",
+    "complaintManagement": "शिकायत प्रबंधन",
+    "reportManagement": "रिपोर्ट प्रबंधन",
+    "creditsManagement": "क्रेडिट प्रबंधन",
+    "greenChampion": "हरित चैम्पियन",
+    "allComplaints": "सभी शिकायतें",
+    "pendingComplaints": "लंबित शिकायतें",
+    "assignedComplaints": "सौंपी गई शिकायतें",
+    "resolvedComplaints": "हल हुई शिकायतें"
+  },
+  "complaints": {
+    "title": "शिकायतें",
+    "newComplaint": "नई शिकायत",
+    "complaintForm": "शिकायत फॉर्म",
+    "name": "नाम",
+    "location": "स्थान",
+    "description": "विवरण",
+    "photo": "फोटो",
+    "uploadPhoto": "फोटो अपलोड करें",
+    "status": "स्थिति",
+    "assignedWorker": "सौंपा गया कार्यकर्ता",
+    "createdAt": "बनाया गया",
+    "noComplaints": "कोई शिकायत नहीं मिली",
+    "complaintSubmitted": "शिकायत सफलतापूर्वक जमा की गई",
+    "assignWorker": "कार्यकर्ता सौंपें",
+    "updateStatus": "स्थिति अपडेट करें",
+    "pending": "लंबित",
+    "assigned": "सौंपा गया",
+    "inProgress": "प्रगति में",
+    "resolved": "हल हो गया",
+    "cancelled": "रद्द किया गया"
+  },
+  "reports": {
+    "title": "रिपोर्ट",
+    "newReport": "नई रिपोर्ट",
+    "reportForm": "रिपोर्ट फॉर्म",
+    "complaintId": "शिकायत आईडी",
+    "description": "विवरण",
+    "reportSubmitted": "रिपोर्ट सफलतापूर्वक जमा की गई",
+    "noReports": "कोई रिपोर्ट नहीं मिली",
+    "open": "खुला",
+    "investigating": "जांच में",
+    "closed": "बंद"
+  },
+  "credits": {
+    "title": "क्रेडिट",
+    "myCredits": "मेरे क्रेडिट",
+    "totalCredits": "कुल क्रेडिट",
+    "earnCredits": "क्रेडिट कमाएं",
+    "redeemCredits": "क्रेडिट रिडीम करें",
+    "redeemCode": "रिडीम कोड",
+    "creditsRequired": "रिडेम्पशन के लिए 100 क्रेडिट आवश्यक",
+    "creditsAdded": "क्रेडिट सफलतापूर्वक जोड़े गए",
+    "creditsRedeemed": "क्रेडिट सफलतापूर्वक रिडीम किए गए",
+    "insufficientCredits": "अपर्याप्त क्रेडिट",
+    "addCredits": "क्रेडिट जोड़ें",
+    "amount": "राशि"
+  },
+  "workers": {
+    "title": "कार्यकर्ता",
+    "workerDirectory": "कार्यकर्ता निर्देशिका",
+    "name": "नाम",
+    "phone": "फोन",
+    "priceSteel": "स्टील की कीमत (प्रति किलो)",
+    "pricePlastic": "प्लास्टिक की कीमत (प्रति किलो)",
+    "pricePaper": "कागज की कीमत (प्रति किलो)",
+    "contact": "संपर्क",
+    "noWorkers": "कोई कार्यकर्ता नहीं मिला"
+  },
+  "awarenessVideo": {
+    "title": "पर्यावरण जागरूकता",
+    "subtitle": "अपशिष्ट प्रबंधन के बारे में यह महत्वपूर्ण वीडियो देखें",
+    "watchVideo": "वीडियो देखें",
+    "skipForNow": "अभी छोड़ें",
+    "videoWatched": "देखने के लिए धन्यवाद! आपको 10 क्रेडिट मिले हैं।"
+  },
+  "greenChampion": {
+    "title": "हरित चैम्पियन",
+    "subtitle": "सबसे अधिक पर्यावरणीय क्रेडिट वाला उपयोगकर्ता",
+    "noChampion": "अभी तक कोई हरित चैम्पियन नहीं",
+    "credits": "क्रेडिट"
+  },
+  "forms": {
+    "required": "यह फील्ड आवश्यक है",
+    "invalidEmail": "गलत ईमेल पता",
+    "minLength": "न्यूनतम {{count}} अक्षर आवश्यक",
+    "maxLength": "अधिकतम {{count}} अक्षर अनुमतित"
+  },
+  "messages": {
+    "success": "ऑपरेशन सफलतापूर्वक पूरा हुआ",
+    "error": "एक त्रुटि हुई",
+    "networkError": "नेटवर्क त्रुटि। कृपया अपना कनेक्शन जांचें।",
+    "serverError": "सर्वर त्रुटि। कृपया बाद में पुनः प्रयास करें।",
+    "notFound": "संसाधन नहीं मिला",
+    "unauthorized": "अनधिकृत पहुंच",
+    "confirmDelete": "क्या आप वाकई इस आइटम को हटाना चाहते हैं?",
+    "noData": "कोई डेटा उपलब्ध नहीं"
+  },
+  "navigation": {
+    "home": "होम",
+    "dashboard": "डैशबोर्ड",
+    "complaints": "शिकायतें",
+    "reports": "रिपोर्ट",
+    "credits": "क्रेडिट",
+    "workers": "कार्यकर्ता",
+    "settings": "सेटिंग",
+    "help": "सहायता",
+    "about": "के बारे में"
+  }
+}

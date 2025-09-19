@@ -1,0 +1,164 @@
+{
+  "app": {
+    "title": "గార్డియన్ గ్రీన్",
+    "subtitle": "ఎకో-వేస్ట్ మేనేజ్‌మెంట్ సిస్టం"
+  },
+  "common": {
+    "loading": "లోడ్ అవుతోంది...",
+    "submit": "సమర్పించు",
+    "cancel": "రద్దు చేయి",
+    "save": "సేవ్ చేయి",
+    "delete": "తొలగించు",
+    "edit": "సవరించు",
+    "view": "చూడు",
+    "close": "మూసివేయి",
+    "yes": "అవును",
+    "no": "లేదు",
+    "search": "వెతుకు",
+    "filter": "ఫిల్టర్",
+    "clear": "క్లియర్",
+    "back": "వెనుకకు",
+    "next": "తరువాత",
+    "previous": "మునుపటి",
+    "refresh": "రిఫ్రెష్",
+    "logout": "లాగ్అవుట్"
+  },
+  "auth": {
+    "login": "లాగిన్",
+    "email": "ఇమెయిల్",
+    "password": "పాస్‌వర్డ్",
+    "loginButton": "లాగిన్ చేయి",
+    "welcomeBack": "తిరిగి స్వాగతం",
+    "enterCredentials": "మీ ఖాతాను యాక్సెస్ చేయడానికి మీ వివరాలను నమోదు చేయండి",
+    "invalidCredentials": "తప్పుడు వివరాలు",
+    "loginSuccess": "లాగిన్ విజయవంతం"
+  },
+  "header": {
+    "dashboard": "డాష్‌బోర్డ్",
+    "complaints": "ఫిర్యాదులు",
+    "reports": "రిపోర్ట్స్",
+    "credits": "క్రెడిట్స్",
+    "workers": "కార్మికులు",
+    "profile": "ప్రొఫైల్",
+    "language": "భాష"
+  },
+  "user": {
+    "dashboard": "యూజర్ డాష్‌బోర్డ్",
+    "welcomeMessage": "గార్డియన్ గ్రీన్‌కు స్వాగతం",
+    "newComplaint": "కొత్త ఫిర్యాదు",
+    "myComplaints": "నా ఫిర్యాదులు",
+    "myCredits": "నా క్రెడిట్స్",
+    "workerDirectory": "కార్మిక డైరెక్టరీ",
+    "awarenessVideo": "అవగాహన వీడియో"
+  },
+  "admin": {
+    "dashboard": "అడ్మిన్ డాష్‌బోర్డ్",
+    "complaintManagement": "ఫిర్యాదు నిర్వహణ",
+    "reportManagement": "రిపోర్ట్ నిర్వహణ",
+    "creditsManagement": "క్రెడిట్ నిర్వహణ",
+    "greenChampion": "గ్రీన్ ఛాంపియన్",
+    "allComplaints": "అన్ని ఫిర్యాదులు",
+    "pendingComplaints": "పెండింగ్ ఫిర్యాదులు",
+    "assignedComplaints": "కేటాయించిన ఫిర్యాదులు",
+    "resolvedComplaints": "పరిష్కరించిన ఫిర్యాదులు"
+  },
+  "complaints": {
+    "title": "ఫిర్యాదులు",
+    "newComplaint": "కొత్త ఫిర్యాదు",
+    "complaintForm": "ఫిర్యాదు ఫారం",
+    "name": "పేరు",
+    "location": "స్థానం",
+    "description": "వివరణ",
+    "photo": "ఫోటో",
+    "uploadPhoto": "ఫోటో అప్‌లోడ్ చేయి",
+    "status": "స్థితి",
+    "assignedWorker": "కేటాయించిన కార్మికుడు",
+    "createdAt": "సృష్టించబడింది",
+    "noComplaints": "ఫిర్యాదులు కనుగొనబడలేదు",
+    "complaintSubmitted": "ఫిర్యాదు విజయవంతంగా సమర్పించబడింది",
+    "assignWorker": "కార్మికుడిని కేటాయించు",
+    "updateStatus": "స్థితిని అప్‌డేట్ చేయి",
+    "pending": "పెండింగ్",
+    "assigned": "కేటాయించబడింది",
+    "inProgress": "ప్రోగ్రెస్‌లో",
+    "resolved": "పరిష్కరించబడింది",
+    "cancelled": "రద్దు చేయబడింది"
+  },
+  "reports": {
+    "title": "రిపోర్ట్స్",
+    "newReport": "కొత్త రిపోర్ట్",
+    "reportForm": "రిపోర్ట్ ఫారం",
+    "complaintId": "ఫిర్యాదు ID",
+    "description": "వివరణ",
+    "reportSubmitted": "రిపోర్ట్ విజయవంతంగా సమర్పించబడింది",
+    "noReports": "రిపోర్ట్స్ కనుగొనబడలేదు",
+    "open": "తెరిచి",
+    "investigating": "దర్యాప్తులో",
+    "closed": "మూసివేయబడింది"
+  },
+  "credits": {
+    "title": "క్రెడిట్స్",
+    "myCredits": "నా క్రెడిట్స్",
+    "totalCredits": "మొత్తం క్రెడిట్స్",
+    "earnCredits": "క్రెడిట్స్ సంపాదించు",
+    "redeemCredits": "క్రెడిట్స్ రిడీమ్ చేయి",
+    "redeemCode": "రిడీమ్ కోడ్",
+    "creditsRequired": "రిడెంప్షన్ కోసం 100 క్రెడిట్స్ అవసరం",
+    "creditsAdded": "క్రెడిట్స్ విజయవంతంగా జోడించబడ్డాయి",
+    "creditsRedeemed": "క్రెడిట్స్ విజయవంతంగా రిడీమ్ చేయబడ్డాయి",
+    "insufficientCredits": "తగినంత క్రెడిట్స్ లేవు",
+    "addCredits": "క్రెడిట్స్ జోడించు",
+    "amount": "మొత్తం"
+  },
+  "workers": {
+    "title": "కార్మికులు",
+    "workerDirectory": "కార్మిక డైరెక్టరీ",
+    "name": "పేరు",
+    "phone": "ఫోన్",
+    "priceSteel": "ఉక్కు ధర (కిలో రేట్)",
+    "pricePlastic": "ప్లాస్టిక్ ధర (కిలో రేట్)",
+    "pricePaper": "కాగితం ధర (కిలో రేట్)",
+    "contact": "సంప్రదించు",
+    "noWorkers": "కార్మికులు కనుగొనబడలేదు"
+  },
+  "awarenessVideo": {
+    "title": "పర్యావరణ అవగాహన",
+    "subtitle": "వేస్ట్ మేనేజ్‌మెంట్ గురించి ఈ ముఖ్యమైన వీడియోను చూడండి",
+    "watchVideo": "వీడియో చూడు",
+    "skipForNow": "ఇప్పుడు దాటవేయి",
+    "videoWatched": "చూసినందుకు ధన్యవాదాలు! మీకు 10 క్రెడిట్స్ లభించాయి."
+  },
+  "greenChampion": {
+    "title": "గ్రీన్ ఛాంపియన్",
+    "subtitle": "అత్యధిక పర్యావరణ క్రెడిట్స్ ఉన్న యూజర్",
+    "noChampion": "ఇంకా గ్రీన్ ఛాంపియన్ లేదు",
+    "credits": "క్రెడిట్స్"
+  },
+  "forms": {
+    "required": "ఈ ఫీల్డ్ అవసరం",
+    "invalidEmail": "తప్పుడు ఇమెయిల్ అడ్రస్",
+    "minLength": "కనిష్టంగా {{count}} అక్షరాలు అవసరం",
+    "maxLength": "గరిష్టంగా {{count}} అక్షరాలు అనుమతించబడతాయి"
+  },
+  "messages": {
+    "success": "ఆపరేషన్ విజయవంతంగా పూర్తయింది",
+    "error": "ఒక లోపం జరిగింది",
+    "networkError": "నెట్‌వర్క్ లోపం. దయచేసి మీ కనెక్షన్‌ని తనిఖీ చేయండి.",
+    "serverError": "సర్వర్ లోపం. దయచేసి తర్వాత మళ్లీ ప్రయత్నించండి.",
+    "notFound": "రిసోర్స్ కనుగొనబడలేదు",
+    "unauthorized": "అనధికృత యాక్సెస్",
+    "confirmDelete": "మీరు నిజంగా ఈ ఐటెమ్‌ని తొలగించాలనుకుంటున్నారా?",
+    "noData": "డేటా అందుబాటులో లేదు"
+  },
+  "navigation": {
+    "home": "హోమ్",
+    "dashboard": "డాష్‌బోర్డ్",
+    "complaints": "ఫిర్యాదులు",
+    "reports": "రిపోర్ట్స్",
+    "credits": "క్రెడిట్స్",
+    "workers": "కార్మికులు",
+    "settings": "సెట్టింగ్స్",
+    "help": "సహాయం",
+    "about": "గురించి"
+  }
+}

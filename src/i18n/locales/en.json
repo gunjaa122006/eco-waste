@@ -1,0 +1,172 @@
+{
+  "app": {
+    "title": "Guardian Green",
+    "subtitle": "EcoWaste Management System"
+  },
+  "common": {
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "refresh": "Refresh",
+    "logout": "Logout",
+    "optional": "Optional",
+    "export": "Export"
+  },
+  "auth": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Login",
+    "welcomeBack": "Welcome Back",
+    "enterCredentials": "Enter your credentials to access your account",
+    "invalidCredentials": "Invalid credentials",
+    "loginSuccess": "Login successful"
+  },
+  "header": {
+    "dashboard": "Dashboard",
+    "complaints": "Complaints",
+    "reports": "Reports",
+    "credits": "Credits",
+    "workers": "Workers",
+    "profile": "Profile",
+    "language": "Language"
+  },
+  "user": {
+    "dashboard": "User Dashboard",
+    "welcomeMessage": "Welcome to Guardian Green",
+    "newComplaint": "New Complaint",
+    "myComplaints": "My Complaints",
+    "myCredits": "My Credits",
+    "workerDirectory": "Worker Directory",
+    "awarenessVideo": "Awareness Video"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "complaintManagement": "Complaint Management",
+    "reportManagement": "Report Management",
+    "creditsManagement": "Credits Management",
+    "greenChampion": "Green Champion",
+    "allComplaints": "All Complaints",
+    "pendingComplaints": "Pending Complaints",
+    "assignedComplaints": "Assigned Complaints",
+    "resolvedComplaints": "Resolved Complaints"
+  },
+  "complaints": {
+    "title": "Complaints",
+    "newComplaint": "New Complaint",
+    "complaintForm": "Complaint Form",
+    "name": "Name",
+    "location": "Location",
+    "description": "Description",
+    "photo": "Photo",
+    "uploadPhoto": "Upload Photo",
+    "status": "Status",
+    "priority": "Priority",
+    "assignedWorker": "Assigned Worker",
+    "createdAt": "Created At",
+    "noComplaints": "No complaints found",
+    "complaintSubmitted": "Complaint submitted successfully",
+    "assignWorker": "Assign Worker",
+    "updateStatus": "Update Status",
+    "pending": "Pending",
+    "assigned": "Assigned",
+    "inProgress": "In Progress",
+    "resolved": "Resolved",
+    "cancelled": "Cancelled",
+    "high": "High Priority",
+    "medium": "Medium Priority",
+    "low": "Low Priority",
+    "urgent": "Urgent",
+    "normal": "Normal"
+  },
+  "reports": {
+    "title": "Reports",
+    "newReport": "New Report",
+    "reportForm": "Report Form",
+    "complaintId": "Complaint ID",
+    "description": "Description",
+    "reportSubmitted": "Report submitted successfully",
+    "noReports": "No reports found",
+    "open": "Open",
+    "investigating": "Investigating",
+    "closed": "Closed"
+  },
+  "credits": {
+    "title": "Credits",
+    "myCredits": "My Credits",
+    "totalCredits": "Total Credits",
+    "earnCredits": "Earn Credits",
+    "redeemCredits": "Redeem Credits",
+    "redeemCode": "Redeem Code",
+    "creditsRequired": "100 credits required for redemption",
+    "creditsAdded": "Credits added successfully",
+    "creditsRedeemed": "Credits redeemed successfully",
+    "insufficientCredits": "Insufficient credits",
+    "addCredits": "Add Credits",
+    "amount": "Amount"
+  },
+  "workers": {
+    "title": "Workers",
+    "workerDirectory": "Worker Directory",
+    "name": "Name",
+    "phone": "Phone",
+    "priceSteel": "Steel Price (per kg)",
+    "pricePlastic": "Plastic Price (per kg)",
+    "pricePaper": "Paper Price (per kg)",
+    "contact": "Contact",
+    "noWorkers": "No workers found"
+  },
+  "awarenessVideo": {
+    "title": "Environmental Awareness",
+    "subtitle": "Watch this important video about waste management",
+    "watchVideo": "Watch Video",
+    "skipForNow": "Skip for Now",
+    "videoWatched": "Thank you for watching! You've earned 10 credits."
+  },
+  "greenChampion": {
+    "title": "Green Champion",
+    "subtitle": "User with the highest environmental credits",
+    "noChampion": "No green champion yet",
+    "credits": "Credits"
+  },
+  "forms": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "minLength": "Minimum {{count}} characters required",
+    "maxLength": "Maximum {{count}} characters allowed"
+  },
+  "messages": {
+    "success": "Operation completed successfully",
+    "error": "An error occurred",
+    "networkError": "Network error. Please check your connection.",
+    "serverError": "Server error. Please try again later.",
+    "notFound": "Resource not found",
+    "unauthorized": "Unauthorized access",
+    "confirmDelete": "Are you sure you want to delete this item?",
+    "noData": "No data available"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "complaints": "Complaints",
+    "reports": "Reports",
+    "credits": "Credits",
+    "workers": "Workers",
+    "settings": "Settings",
+    "help": "Help",
+    "about": "About"
+  }
+}

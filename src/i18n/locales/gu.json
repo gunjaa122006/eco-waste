@@ -1,0 +1,164 @@
+{
+  "app": {
+    "title": "ગાર્ડિયન ગ્રીન",
+    "subtitle": "ઇકો-વેસ્ટ મેનેજમેન્ટ સિસ્ટમ"
+  },
+  "common": {
+    "loading": "લોડ થઈ રહ્યું છે...",
+    "submit": "સબમિટ કરો",
+    "cancel": "રદ કરો",
+    "save": "સેવ કરો",
+    "delete": "ડિલીટ કરો",
+    "edit": "એડિટ કરો",
+    "view": "જુઓ",
+    "close": "બંધ કરો",
+    "yes": "હા",
+    "no": "ના",
+    "search": "શોધો",
+    "filter": "ફિલ્ટર",
+    "clear": "ક્લિયર કરો",
+    "back": "પાછળ",
+    "next": "આગળ",
+    "previous": "પહેલાં",
+    "refresh": "રિફ્રેશ કરો",
+    "logout": "લોગઆઉટ"
+  },
+  "auth": {
+    "login": "લોગિન",
+    "email": "ઇમેઇલ",
+    "password": "પાસવર્ડ",
+    "loginButton": "લોગિન કરો",
+    "welcomeBack": "પાછા સ્વાગત છે",
+    "enterCredentials": "તમારા એકાઉન્ટમાં પ્રવેશ માટે તમારી વિગતો દાખલ કરો",
+    "invalidCredentials": "ખોટી વિગતો",
+    "loginSuccess": "લોગિન સફળ"
+  },
+  "header": {
+    "dashboard": "ડેશબોર્ડ",
+    "complaints": "ફરિયાદો",
+    "reports": "રિપોર્ટ",
+    "credits": "ક્રેડિટ",
+    "workers": "કામદારો",
+    "profile": "પ્રોફાઇલ",
+    "language": "ભાષા"
+  },
+  "user": {
+    "dashboard": "યુઝર ડેશબોર્ડ",
+    "welcomeMessage": "ગાર્ડિયન ગ્રીનમાં આપનું સ્વાગત છે",
+    "newComplaint": "નવી ફરિયાદ",
+    "myComplaints": "મારી ફરિયાદો",
+    "myCredits": "મારી ક્રેડિટ",
+    "workerDirectory": "કામદાર ડિરેક્ટરી",
+    "awarenessVideo": "જાગૃતિ વીડિયો"
+  },
+  "admin": {
+    "dashboard": "એડમિન ડેશબોર્ડ",
+    "complaintManagement": "ફરિયાદ વ્યવસ્થાપન",
+    "reportManagement": "રિપોર્ટ વ્યવસ્થાપન",
+    "creditsManagement": "ક્રેડિટ વ્યવસ્થાપન",
+    "greenChampion": "ગ્રીન ચેમ્પિયન",
+    "allComplaints": "બધી ફરિયાદો",
+    "pendingComplaints": "બાકી ફરિયાદો",
+    "assignedComplaints": "સોંપેલી ફરિયાદો",
+    "resolvedComplaints": "ઉકેલાયેલી ફરિયાદો"
+  },
+  "complaints": {
+    "title": "ફરિયાદો",
+    "newComplaint": "નવી ફરિયાદ",
+    "complaintForm": "ફરિયાદ ફોર્મ",
+    "name": "નામ",
+    "location": "સ્થાન",
+    "description": "વર્ણન",
+    "photo": "ફોટો",
+    "uploadPhoto": "ફોટો અપલોડ કરો",
+    "status": "સ્થિતિ",
+    "assignedWorker": "સોંપેલ કામદાર",
+    "createdAt": "બનાવેલ",
+    "noComplaints": "કોઈ ફરિયાદ મળી નથી",
+    "complaintSubmitted": "ફરિયાદ સફળતાપૂર્વક સબમિટ થઈ",
+    "assignWorker": "કામદાર સોંપો",
+    "updateStatus": "સ્થિતિ અપડેટ કરો",
+    "pending": "બાકી",
+    "assigned": "સોંપેલ",
+    "inProgress": "પ્રગતિમાં",
+    "resolved": "ઉકેલાયેલ",
+    "cancelled": "રદ કરેલ"
+  },
+  "reports": {
+    "title": "રિપોર્ટ",
+    "newReport": "નવી રિપોર્ટ",
+    "reportForm": "રિપોર્ટ ફોર્મ",
+    "complaintId": "ફરિયાદ આઈડી",
+    "description": "વર્ણન",
+    "reportSubmitted": "રિપોર્ટ સફળતાપૂર્વક સબમિટ થઈ",
+    "noReports": "કોઈ રિપોર્ટ મળી નથી",
+    "open": "ખુલ્લી",
+    "investigating": "તપાસમાં",
+    "closed": "બંધ"
+  },
+  "credits": {
+    "title": "ક્રેડિટ",
+    "myCredits": "મારી ક્રેડિટ",
+    "totalCredits": "કુલ ક્રેડિટ",
+    "earnCredits": "ક્રેડિટ કમાવો",
+    "redeemCredits": "ક્રેડિટ રીડીમ કરો",
+    "redeemCode": "રીડીમ કોડ",
+    "creditsRequired": "રીડેમ્પશન માટે 100 ક્રેડિટ જરૂરી",
+    "creditsAdded": "ક્રેડિટ સફળતાપૂર્વક ઉમેરાયા",
+    "creditsRedeemed": "ક્રેડિટ સફળતાપૂર્વક રીડીમ થયા",
+    "insufficientCredits": "અપૂરતી ક્રેડિટ",
+    "addCredits": "ક્રેડિટ ઉમેરો",
+    "amount": "રકમ"
+  },
+  "workers": {
+    "title": "કામદારો",
+    "workerDirectory": "કામદાર ડિરેક્ટરી",
+    "name": "નામ",
+    "phone": "ફોન",
+    "priceSteel": "સ્ટીલની કિંમત (પ્રતિ કિલો)",
+    "pricePlastic": "પ્લાસ્ટિકની કિંમત (પ્રતિ કિલો)",
+    "pricePaper": "કાગળની કિંમત (પ્રતિ કિલો)",
+    "contact": "સંપર્ક",
+    "noWorkers": "કોઈ કામદાર મળ્યા નથી"
+  },
+  "awarenessVideo": {
+    "title": "પર્યાવરણ જાગૃતિ",
+    "subtitle": "વેસ્ટ મેનેજમેન્ટ વિશે આ મહત્વપૂર્ણ વીડિયો જુઓ",
+    "watchVideo": "વીડિયો જુઓ",
+    "skipForNow": "હમણાં છોડો",
+    "videoWatched": "જોવા બદલ આભાર! તમને 10 ક્રેડિટ મળ્યા છે."
+  },
+  "greenChampion": {
+    "title": "ગ્રીન ચેમ્પિયન",
+    "subtitle": "સૌથી વધુ પર્યાવરણીય ક્રેડિટ ધરાવતા યુઝર",
+    "noChampion": "હજુ કોઈ ગ્રીન ચેમ્પિયન નથી",
+    "credits": "ક્રેડિટ"
+  },
+  "forms": {
+    "required": "આ ફીલ્ડ આવશ્યક છે",
+    "invalidEmail": "ખોટું ઇમેઇલ એડ્રેસ",
+    "minLength": "ઓછામાં ઓછા {{count}} અક્ષરો જરૂરી",
+    "maxLength": "વધુમાં વધુ {{count}} અક્ષરો મંજૂર"
+  },
+  "messages": {
+    "success": "ઓપરેશન સફળતાપૂર્વક પૂર્ણ થયું",
+    "error": "ભૂલ થઈ છે",
+    "networkError": "નેટવર્ક ભૂલ. કૃપા કરીને તમારું કનેક્શન ચેક કરો.",
+    "serverError": "સર્વર ભૂલ. કૃપા કરીને પછીથી ફરી પ્રયાસ કરો.",
+    "notFound": "રિસોર્સ મળ્યો નથી",
+    "unauthorized": "અનધિકૃત પ્રવેશ",
+    "confirmDelete": "તમે ખરેખર આ આઈટમને ડિલીટ કરવા માગો છો?",
+    "noData": "કોઈ ડેટા ઉપલબ્ધ નથી"
+  },
+  "navigation": {
+    "home": "હોમ",
+    "dashboard": "ડેશબોર્ડ",
+    "complaints": "ફરિયાદો",
+    "reports": "રિપોર્ટ",
+    "credits": "ક્રેડિટ",
+    "workers": "કામદારો",
+    "settings": "સેટિંગ્સ",
+    "help": "મદદ",
+    "about": "વિશે"
+  }
+}
